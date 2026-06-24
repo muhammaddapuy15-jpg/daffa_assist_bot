@@ -1,0 +1,13 @@
+{
+    "name": "daffa-assist-bot",
+    "version": "1.0.0",
+    "description": "Telegram bot powered by DeepSeek AI",
+    "main": "bot.js",
+    "scripts": {
+        "start": "node bot.js"
+    },
+    "dependencies": {
+        "node-fetch": "^2.7.0",
+        "ws": "^8.21.0"
+    }
+}
